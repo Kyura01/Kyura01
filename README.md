@@ -90,7 +90,7 @@ kyura01@github:~$ _
 <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kyura01&theme=tokyonight" alt="Repos per language" />
 <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kyura01&theme=tokyonight" alt="Most used language by commits" />
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kyura01&theme=tokyo-night&hide_border=true&bg_color=1A1B26&color=7AA2F7&line=BB9AF7&point=C0CAF5&area=true" alt="Contribution activity graph" />
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kyura01&theme=tokyonight" alt="Profile details and contribution graph" />
 
 </div>
 
